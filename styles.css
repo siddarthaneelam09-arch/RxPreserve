@@ -1,0 +1,289 @@
+
+:root {
+    --primary: #2457D6;
+    --primary-hover: #1744B5;
+    --navy: #101C35;
+    --heading: #14213D;
+    --text: #334155;
+    --muted: #64748B;
+    --background: #F1F5FB;
+    --surface: #FFFFFF;
+    --border: #D8E1EC;
+}
+
+/* Main application */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: var(--background) !important;
+    color: var(--text) !important;
+}
+
+.main .block-container {
+    max-width: 1500px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Headings and text */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--heading) !important;
+    font-weight: 750 !important;
+}
+
+.main p,
+.main li,
+.main label,
+.main [data-testid="stMarkdownContainer"] {
+    color: var(--text);
+}
+
+[data-testid="stCaptionContainer"] {
+    color: var(--muted) !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: var(--navy) !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+/* Forms */
+[data-testid="stForm"] {
+    background: #FFFFFF !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 16px !important;
+    padding: 28px !important;
+    box-shadow: 0 5px 20px rgba(16, 28, 53, 0.06);
+}
+
+[data-testid="stForm"] label,
+[data-testid="stForm"] label p,
+[data-testid="stForm"] [data-testid="stMarkdownContainer"] {
+    color: #172B4D !important;
+    font-weight: 650 !important;
+}
+
+/* Text, number and date inputs */
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-testid="stDateInput"] input,
+[data-testid="stTextArea"] textarea {
+    background: #FFFFFF !important;
+    color: #172B4D !important;
+    -webkit-text-fill-color: #172B4D !important;
+    border: 1px solid #AAB9CC !important;
+    border-radius: 9px !important;
+}
+
+/* Input focus */
+[data-testid="stTextInput"] input:focus,
+[data-testid="stNumberInput"] input:focus,
+[data-testid="stTextArea"] textarea:focus {
+    border: 2px solid var(--primary) !important;
+    box-shadow: 0 0 0 2px rgba(36, 87, 214, 0.12);
+}
+
+/* Placeholders */
+input::placeholder,
+textarea::placeholder {
+    color: #718096 !important;
+    -webkit-text-fill-color: #718096 !important;
+    opacity: 1 !important;
+}
+
+/* Dropdowns */
+[data-testid="stSelectbox"] [data-baseweb="select"] > div,
+[data-testid="stMultiSelect"] [data-baseweb="select"] > div {
+    background: #FFFFFF !important;
+    color: #172B4D !important;
+    border-color: #AAB9CC !important;
+    border-radius: 9px !important;
+}
+
+[data-testid="stSelectbox"] *,
+[data-testid="stMultiSelect"] * {
+    color: #172B4D !important;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="menu"] {
+    background: #FFFFFF !important;
+}
+
+[role="option"] {
+    background: #FFFFFF !important;
+    color: #172B4D !important;
+}
+
+[role="option"]:hover {
+    background: #E8F0FF !important;
+}
+
+/* Radio buttons and checkboxes */
+[data-testid="stRadio"] label,
+[data-testid="stCheckbox"] label {
+    color: #172B4D !important;
+}
+
+/* Buttons */
+.stButton button,
+.stFormSubmitButton button {
+    background: var(--primary) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 9px !important;
+    padding: 10px 20px !important;
+    font-weight: 700 !important;
+    transition: 0.2s ease;
+}
+
+.stButton button:hover,
+.stFormSubmitButton button:hover {
+    background: var(--primary-hover) !important;
+    color: #FFFFFF !important;
+}
+
+/* Dashboard metric cards */
+.metric-card {
+    background: #FFFFFF;
+    padding: 23px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(16, 28, 53, 0.05);
+    min-height: 115px;
+}
+
+.metric-label {
+    color: #52647A !important;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.metric-value {
+    color: var(--heading) !important;
+    font-size: 32px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+/* Expanders */
+[data-testid="stExpander"] {
+    background: #FFFFFF !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stExpander"] summary,
+[data-testid="stExpander"] summary p {
+    color: #172B4D !important;
+    font-weight: 650 !important;
+}
+
+/* Tabs */
+button[data-baseweb="tab"] {
+    color: #334155 !important;
+    font-weight: 650 !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: var(--primary) !important;
+}
+
+/* Data tables */
+[data-testid="stDataFrame"] {
+    background: #FFFFFF !important;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+    border-radius: 10px !important;
+}
+
+/* File uploader */
+[data-testid="stFileUploader"] {
+    background: #FFFFFF !important;
+    border: 1px dashed #9BAEC5 !important;
+    border-radius: 12px !important;
+    padding: 12px !important;
+}
+
+[data-testid="stFileUploader"] * {
+    color: #334155;
+}
+
+/* Dividers */
+hr {
+    border-color: var(--border) !important;
+}
+
+
+/* FIX: Patient dropdown text visibility */
+
+div[data-baseweb="select"] > div {
+    background-color: #FFFFFF !important;
+    border: 1px solid #CBD5E1 !important;
+}
+
+div[data-baseweb="select"] input {
+    color: #14213D !important;
+    -webkit-text-fill-color: #14213D !important;
+}
+
+div[data-baseweb="select"] span {
+    color: #14213D !important;
+}
+
+div[role="listbox"] {
+    background-color: #FFFFFF !important;
+}
+
+li[role="option"] {
+    background-color: #FFFFFF !important;
+    color: #14213D !important;
+}
+
+li[role="option"]:hover {
+    background-color: #E8F0FE !important;
+    color: #14213D !important;
+}
+
+/* STRONG FIX - Streamlit dropdown visibility */
+
+.stSelectbox div[data-baseweb="select"] > div {
+    background-color: #FFFFFF !important;
+    border: 1px solid #94A3B8 !important;
+    color: #14213D !important;
+}
+
+.stSelectbox div[data-baseweb="select"] * {
+    color: #14213D !important;
+    -webkit-text-fill-color: #14213D !important;
+}
+
+.stSelectbox div[data-baseweb="select"] input {
+    background-color: #FFFFFF !important;
+    color: #14213D !important;
+    -webkit-text-fill-color: #14213D !important;
+}
+
+div[data-baseweb="popover"] {
+    background-color: #FFFFFF !important;
+}
+
+div[data-baseweb="popover"] * {
+    color: #14213D !important;
+}
+
+div[role="option"] {
+    background-color: #FFFFFF !important;
+    color: #14213D !important;
+}
+
+div[role="option"]:hover {
+    background-color: #DBEAFE !important;
+} 
